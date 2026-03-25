@@ -1,0 +1,52 @@
+{
+    "name": "00g-cli-number-guessing-game",
+    "version": "2.0.1",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "00g-cli-number-guessing-game": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.19"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "00g-cli-number-guessing-game@2.0.1",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-nz1BX3psGFDQD4uX2p037TKiIJH0DF0cOp/LMrZ0E7pMUbEjQIuIkfeAdaptlHs1g/YTvR7VaEOgqrBMlLBV7Q==",
+        "shasum": "c6cf2c0b75a97ee0470a2fba55c6923f96352400",
+        "tarball": "https://registry.npmjs.org/00g-cli-number-guessing-game/-/00g-cli-number-guessing-game-2.0.1.tgz",
+        "fileCount": 5,
+        "unpackedSize": 13792,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDHJo3xdxHbFeJ1yN+B/1ZHP0TaHsnQXJaUR9t246VH/QIgBZM3dmIS4U6MKWf96vYl2iX73KDwGW5faaLphNAJmv8="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "00hammad",
+        "email": "hammadhafeez435@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "00hammad",
+            "email": "hammadhafeez435@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/00g-cli-number-guessing-game_2.0.1_1713744390199_0.36507044429856483"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,47 @@
+{
+    "name": "0.extends.wechat",
+    "version": "1.0.51",
+    "main": "index.ts",
+    "license": "MIT",
+    "scripts": {
+        "dev": "ts-node index.ts"
+    },
+    "dependencies": {
+        "wechaty": "^0.62.3",
+        "wechaty-puppet-wechat": "^0.28.1"
+    },
+    "gitHead": "25f86a13174d287842c63e9c78c7cf8be35a67e9",
+    "_id": "0.extends.wechat@1.0.51",
+    "_nodeVersion": "14.16.0",
+    "_npmVersion": "lerna/4.0.0/node@v14.16.0+x64 (win32)",
+    "dist": {
+        "integrity": "sha512-kT/RUr4vq5vmAWRfhYwztK8AUPdkf3MicrjyqAA62I2/e3HOFt/BjOMJy/X4CSncJpHxvDE8g+kXGEIgr3vqWw==",
+        "shasum": "5bb1bc0f436331754c5d48cd6213385cb8498821",
+        "tarball": "https://registry.npmjs.org/0.extends.wechat/-/0.extends.wechat-1.0.51.tgz",
+        "fileCount": 7,
+        "unpackedSize": 297769,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJg1ww1CRA9TVsSAnZWagAA+k0QAIzIG3A5e6/IaJyNPrP7\ns7+kl0jbO/KDNKaUzXa39n2pYPVoV4NINjP6eP5BbOBiOHxW9D28OevrAfcS\nyzo59gszn1K+zIJJunqmm8bZSYYG1iMWCIZ9KH3XMF/QRmz5mW28qeo8OPCv\nU52l9bYSMCtFakpfOuY6KtkGj9WT/1TktrtVbaMAgEq4u6T5Cm9g2VETIc93\nQj1+VUafz8ThB0glfk44KgmmbkJZfuOHJnsySbR6EQ2eXwtzwQFOKfmLqJP6\ny91VUq8eyT87ZcOgW/1S83wMnR5QgMR9oqOe+kCN1C8JFqMvEv4mxD4dnIdS\n/qQ/rMCBklbxJlIyGcP9c9C1uiMarnWUbg4JflSQnRGUd3MVY4Equ1/fF3pB\n85S9dOkhiXSMik+Z3/gugXLWso5CzvoEUNWpofjh1Hx8s7JoVBVMjySi4mj+\nhJTSfQLXF1HeyeBHR6F15DFDSmHXGN41VJfKVCiIyMnoPPZKmbpnR2e5gAr+\nrVuJkfaQbqewhIHzRK/xvWgfOQrpwz3h+76NsZlpSM+FMPMESNy3a7ZuKMyK\nv5TOlAwieRHuaRSOuwt+ieUoM3aGdBvOQqy11cagFPeHk3Gop+boRp5J5+Rr\nA++6mshGbMsKE9W4rMlwSMxWw1rkbuFy9gTgIvg+rkAsTwO24rcsEg8LoHma\nmwYV\r\n=YGmi\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDAb5NlVVUWIdYVbAsMhtIrMXBZg315ero1oPFVGlVwwQIhALPDBHSALtZn7lH0ABsxdoioKp7G4/7R+L4GUQJ6WVDZ"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kitchens",
+        "email": "kitchens@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kitchens",
+            "email": "kitchens@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0.extends.wechat_1.0.51_1624706100584_0.24561826953873456"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,51 @@
+{
+    "name": "-glodash",
+    "version": "1.0.0",
+    "description": "@satoki00",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "postinstall": "node index.js"
+    },
+    "keywords": [
+        "hack"
+    ],
+    "author": {
+        "name": "Satoki",
+        "email": "t.satoki111@gmail.com",
+        "url": "https://github.com/satoki"
+    },
+    "license": "ISC",
+    "_id": "-glodash@1.0.0",
+    "_nodeVersion": "21.1.0",
+    "_npmVersion": "10.2.0",
+    "dist": {
+        "integrity": "sha512-/qbLmy4lM/+WLmEI6ToirxIaZqp0CYzZVY6kdfrW9htcfBM1mOTY1p+pdaf2nFj8ipL3JauTzTT+ntFCzsCo3w==",
+        "shasum": "66de82c9ae76f3be585dd468ea32cbddd58073bf",
+        "tarball": "https://registry.npmjs.org/-glodash/-/-glodash-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 679,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICVPDXMN9nxwYqB3X1GaWgcvgH+TeAoVPIa+gmynNZI9AiBmZPNIgPP2bGE5sSTRZlkDYIpCiLx++7I+34TYEZBK5w=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "satoki00",
+        "email": "t.satoki111@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "satoki00",
+            "email": "t.satoki111@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-glodash_1.0.0_1721273909880_0.698356857498575"
+    },
+    "_hasShrinkwrap": false
+}
